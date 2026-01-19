@@ -29,28 +29,28 @@ end module flag_op
 !--------------------------------------------------
 module common_cmuv
 	implicit none
-		! yu: xi•ûŒü—¬‘¬Ayvn:eta•ûŒü—¬‘¬
+		! yu: xiï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ayvn:etaï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 	real(8),dimension(:,:),allocatable :: yu, yun, yv, yvn, wu, wv
 end module common_cmuv
 
 !--------------------------------------------------
 module common_cmc
 	implicit none
-		! yc: •‚—V»”Z“xAycb: ’ê–Ê‚Ì”Z“x
+		! yc: ï¿½ï¿½ï¿½Vï¿½ï¿½ï¿½Zï¿½xï¿½Aycb: ï¿½ï¿½Ê‚Ì”Zï¿½x
 	real(8),dimension(:,:),allocatable :: yc, ycn, ycb
 end module common_cmc
 
 !--------------------------------------------------
 module common_cmuvp
 	implicit none
-		! up, vp: ƒZƒ‹’†‰›‚Ì—¬‘¬(ˆê”ÊÀ•W)Aux, uyFƒZƒ‹’†‰›‚ÌƒfƒJƒ‹ƒg—¬‘¬
+		! up, vp: ï¿½Zï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ì—ï¿½ï¿½ï¿½(ï¿½ï¿½Êï¿½ï¿½W)ï¿½Aux, uyï¿½Fï¿½Zï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ìƒfï¿½Jï¿½ï¿½ï¿½gï¿½ï¿½ï¿½ï¿½
 	real(8),dimension(:,:),allocatable :: up, vp, ux, uy
 end module common_cmuvp
 
 !--------------------------------------------------
 module common_cmhq
 	implicit none
-		! h: …ˆÊAhs: …[
+		! h: ï¿½ï¿½ï¿½ÊAhs: ï¿½ï¿½ï¿½[
 	real(8),dimension(:,:),allocatable :: h, hn, hs, whs
 	real(8),dimension(:),allocatable :: qc, qc_t, qc_t2
 end module common_cmhq
@@ -58,7 +58,7 @@ end module common_cmhq
 !--------------------------------------------------
 module common_cmgrd
 	implicit none
-		! gux, guy, gvx, gvy: CIP‚Ég‚¤—¬‘¬Œù”z(du_xi/dxi, du_xi/det)
+		! gux, guy, gvx, gvy: CIPï¿½Égï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½z(du_xi/dxi, du_xi/det)
 	real(8),dimension(:,:),allocatable :: gux, guy, gvx, gvy, gcx, gcy
 end module common_cmgrd
 
@@ -68,14 +68,14 @@ module common_cmxy
 	real(8),dimension(:,:),allocatable :: x, y, z, eta, ds, dn
 	real(8),dimension(:,:),allocatable :: sj,xi_x,xi_y,et_x, et_y, xi_r, et_r, xi_r_up, et_r_vp
 	real(8),dimension(:,:),allocatable :: z0
-		! zb: Šiq“_‚ÌŒÅ’è°‚‚³Aeta_zb: ƒZƒ‹’†‰›‚Ìzb
+		! zb: ï¿½iï¿½qï¿½_ï¿½ÌŒÅ’è°ï¿½ï¿½ï¿½ï¿½ï¿½Aeta_zb: ï¿½Zï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½zb
 	real(8),dimension(:,:),allocatable :: zb_g, zb, eta_zb
 end module common_cmxy
 
 !--------------------------------------------------
 module common_cmxiet
 	implicit none
-		! up, vp‚Íu‚Æv‚Ì’è‹`“_‚Ì’l
+		! up, vpï¿½ï¿½uï¿½ï¿½vï¿½Ì’ï¿½`ï¿½_ï¿½Ì’l
 	real(8),dimension(:,:),allocatable :: xi_x_up,xi_y_up
 	real(8),dimension(:,:),allocatable :: et_x_up,et_y_up,xi_x_vp, xi_y_vp, et_x_vp, et_y_vp
 end module common_cmxiet
@@ -83,21 +83,21 @@ end module common_cmxiet
 !--------------------------------------------------
 module common_cmtst
 	implicit none
-		! vti: …[•½‹Ï—¬‘¬‚Ìâ‘Î’l
+		! vti: ï¿½ï¿½ï¿½[ï¿½ï¿½ï¿½Ï—ï¿½ï¿½ï¿½ï¿½Ìï¿½Î’l
 	real(8),dimension(:,:),allocatable :: vti, tausta, qsu, usta
 end module common_cmtst
 
 !--------------------------------------------------
 module common_cmuxy
 	implicit none
-		! uxx, uyy: ƒfƒJƒ‹ƒgÀ•W‚Ì—¬‘¬(Šiq“_)Aqbxx, qbyy: ƒfƒJƒ‹ƒgÀ•W‚Ì‘|—¬»—Ê(Šiq“_)
+		! uxx, uyy: ï¿½fï¿½Jï¿½ï¿½ï¿½gï¿½ï¿½ï¿½Wï¿½Ì—ï¿½ï¿½ï¿½(ï¿½iï¿½qï¿½_)ï¿½Aqbxx, qbyy: ï¿½fï¿½Jï¿½ï¿½ï¿½gï¿½ï¿½ï¿½Wï¿½Ì‘|ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½(ï¿½iï¿½qï¿½_)
 	real(8),dimension(:,:),allocatable :: uxx, uyy, qbxx, qbyy
 end module common_cmuxy
 
 !--------------------------------------------------
 module common_cmave
 	implicit none
-		! eave: ‰¡’f–Ê‚Ì•½‹Ï•W‚
+		! eave: ï¿½ï¿½ï¿½fï¿½Ê‚Ì•ï¿½ï¿½Ï•Wï¿½ï¿½
 	real(8),dimension(:)  ,allocatable :: eave, chb, emin, emax
 	real(8),dimension(:,:),allocatable :: eta0
 	real(8),dimension(:,:),allocatable :: b_elv(:,:)
@@ -106,26 +106,26 @@ end module common_cmave
 !--------------------------------------------------
 module common_cmsr
 	implicit none
-		! sr: —¬ü‚Ì‹È—¦
+		! sr: ï¿½ï¿½ï¿½ï¿½ï¿½Ì‹È—ï¿½
 	real(8),dimension(:,:),allocatable :: sr, cos_t, sin_t 
 end module common_cmsr
 
 !--------------------------------------------------
 module common_cmqb
 	implicit none
-		! qb_xi, qb_et: ˆê”ÊÀ•W‚Ì‘|—¬»—Ê
-		! kc: ‘|—¬»ˆÚ“®‚É‘Î‚·‚éŒù”z•â³‚ÌŒW”
+		! qb_xi, qb_et: ï¿½ï¿½Êï¿½ï¿½Wï¿½Ì‘|ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+		! kc: ï¿½|ï¿½ï¿½ï¿½ï¿½ï¿½Ú“ï¿½ï¿½É‘Î‚ï¿½ï¿½ï¿½ï¿½ï¿½zï¿½â³ï¿½ÌŒWï¿½ï¿½
 	real(8),dimension(:,:),allocatable :: qb_xi,qb_et
 	real(8),dimension(:,:),allocatable :: kc, btheta_x, btheta_y, cos_bed, sin_bed
 	real(8),dimension(:,:),allocatable :: theta_x, theta_y, qbxc, qbyc
-		! dzds, dzdn : å—¬‚Æ‰¡’f•ûŒü‚ÌŒù”z
+		! dzds, dzdn : ï¿½å—¬ï¿½Æ‰ï¿½ï¿½fï¿½ï¿½ï¿½ï¿½ï¿½ÌŒï¿½ï¿½z
 	real(8),dimension(:,:),allocatable :: dzds, dzdn, ubnvb
 end module common_cmqb
 
 !--------------------------------------------------
 module common_cmet
 	implicit none
-		! eta_t: eta•ûŒü‚ÌŠiq‚ÌˆÚ“®‘¬“x
+		! eta_t: etaï¿½ï¿½ï¿½ï¿½ï¿½ÌŠiï¿½qï¿½ÌˆÚ“ï¿½ï¿½ï¿½ï¿½x
 	real(8),dimension(:,:),allocatable :: eta_t
 end module common_cmet
 
@@ -157,21 +157,21 @@ end module common_qhyd
 !--------------------------------------------------
 module common_cmke
 	implicit none
-		! yk: —‚êƒGƒlƒ‹ƒM[Aep: Uˆí—¦
+		! yk: ï¿½ï¿½ï¿½ï¿½Gï¿½lï¿½ï¿½ï¿½Mï¿½[ï¿½Aep: ï¿½Uï¿½í—¦
 	real(8),dimension(:,:),allocatable :: yk,ykn, yep,yepn, gkx, gky, gex, gey
 end module common_cmke
 
 !--------------------------------------------------
 module common_cmkep
 	implicit none
-		! k-eƒ‚ƒfƒ‹‚Ì¶¬€‚È‚Ç
+		! k-eï¿½ï¿½ï¿½fï¿½ï¿½ï¿½Ìï¿½ï¿½ï¿½ï¿½ï¿½ï¿½È‚ï¿½
 	real(8),dimension(:,:),allocatable :: ph, pkv, pev, strain
 end module common_cmkep
 
 !--------------------------------------------------
 module common_cmcf
 	implicit none
-		! cf: ‰Í°’ïRŒW”Are: ƒŒƒCƒmƒ‹ƒY”Avege_el: A¶‚Ì‚‚³
+		! cf: ï¿½Íï¿½ï¿½ï¿½Rï¿½Wï¿½ï¿½ï¿½Are: ï¿½ï¿½ï¿½Cï¿½mï¿½ï¿½ï¿½Yï¿½ï¿½ï¿½Avege_el: ï¿½Aï¿½ï¿½ï¿½Ìï¿½ï¿½ï¿½
 	real(8),dimension(:,:),allocatable :: cf, re, cd_veg, vege_el, vege_h
 end module common_cmcf
 
@@ -184,14 +184,14 @@ end module common_cmyp
 !--------------------------------------------------
 module common_cmsnu
 	implicit none
-		! snu: ‰Q“®”S«ŒW”(ƒZƒ‹’†‰›)Asnu_x:snu‚ÌŠiq“_‚Ì’l 
+		! snu: ï¿½Qï¿½ï¿½ï¿½Sï¿½ï¿½ï¿½Wï¿½ï¿½(ï¿½Zï¿½ï¿½ï¿½ï¿½ï¿½ï¿½)ï¿½Asnu_x:snuï¿½ÌŠiï¿½qï¿½_ï¿½Ì’l 
 	real(8),dimension(:,:),allocatable :: snu,snu_x,snu0,snu0_x, snuk,snuk_x
 end module common_cmsnu
 
 !--------------------------------------------------
 module common_cmchunk
 	implicit none
-		! ‰ÍŠİZHŒn‚Ìƒpƒ‰ƒ[ƒ^(2014/3/19“_‚Åg‚Á‚Ä‚È‚¢)
+		! ï¿½ÍŠİZï¿½Hï¿½nï¿½Ìƒpï¿½ï¿½ï¿½ï¿½ï¿½[ï¿½^(2014/3/19ï¿½ï¿½ï¿½_ï¿½Ågï¿½ï¿½ï¿½Ä‚È‚ï¿½)
 	real(8),dimension(:,:),allocatable :: a_chunk, sk_chunk
 	real(8) :: t_chunk, d_chunk,  h_chunk
 end module common_cmchunk
@@ -199,14 +199,14 @@ end module common_cmchunk
 !--------------------------------------------------
 module common_cmab
 	implicit none
-		! ‰^“®•û’ö®’†‚ÌÀ•W•ÏŠ·‚Åo‚Ä‚­‚é€‚ÌŒW”
+		! ï¿½^ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ìï¿½ï¿½Wï¿½ÏŠï¿½ï¿½Åoï¿½Ä‚ï¿½ï¿½é€ï¿½ÌŒWï¿½ï¿½
 	real(8),dimension(:,:,:),allocatable :: alpha, beta
 end module common_cmab
 
 !--------------------------------------------------
 module common_cmdnx
 	implicit none
-		! dnx, dsy: Šiq’†‰›ŠÔ‚Ì‹——£(j, i)
+		! dnx, dsy: ï¿½iï¿½qï¿½ï¿½ï¿½ï¿½ï¿½Ô‚Ì‹ï¿½ï¿½ï¿½(j, i)
 	real(8),dimension(:,:),allocatable :: dnx, dsy
 end module common_cmdnx
 
@@ -219,14 +219,14 @@ end module common_cmquv
 !--------------------------------------------------
 module common_cmqxe
 	implicit none
-		! q_xi, q_et: xi‚Æet•ûŒü‚Ìˆê”ÊÀ•W‚Ì—¬—Ê
+		! q_xi, q_et: xiï¿½ï¿½etï¿½ï¿½ï¿½ï¿½ï¿½Ìˆï¿½Êï¿½ï¿½Wï¿½Ì—ï¿½ï¿½ï¿½
 	real(8),dimension(:,:),allocatable :: q_xi, q_et
 end module common_cmqxe
 
 !--------------------------------------------------
 module common_cmdex
 	implicit none
-		! dex: 1ƒXƒeƒbƒv‚Ì‰Í°•Ï“®—Ê
+		! dex: 1ï¿½Xï¿½eï¿½bï¿½vï¿½Ì‰Íï¿½ï¿½Ï“ï¿½ï¿½ï¿½
 	real(8),dimension(:,:),allocatable :: dex
 end module common_cmdex
 
@@ -245,22 +245,22 @@ end module common_output
 !--------------------------------------------------
 module mix
 	implicit none
-		! nk: —±ŒaŠK‘w‚Ì”(1`)
+		! nk: ï¿½ï¿½ï¿½aï¿½Kï¿½wï¿½Ìï¿½(1ï¿½`)
 	integer :: j_mix, nk, nm
-		! nb: ŠeƒZƒ‹‚Ì‘ÍÏ‘w‚Ì”
+		! nb: ï¿½eï¿½Zï¿½ï¿½ï¿½Ì‘ÍÏ‘wï¿½Ìï¿½
 	integer,dimension(:,:),allocatable :: nb, flg_mix
-		! e_d: ‘ÍÏ‘wŒúAe_thick: ˆÚ“®‘wŒúAe_m: ŒğŠ·‘wŒú
+		! e_d: ï¿½ÍÏ‘wï¿½ï¿½ï¿½Ae_thick: ï¿½Ú“ï¿½ï¿½wï¿½ï¿½ï¿½Ae_m: ï¿½ï¿½ï¿½ï¿½ï¿½wï¿½ï¿½
 	real(8) :: e_d, e_thick, e_m
-		! ddk: Še—±ŒaƒTƒCƒYAtsci: Õ•ÁŒø‰Ê‚ğl—¶‚µ‚È‚¢‚Æ‚«‚Ì–³ŸŒ³ŒÀŠE‘|—¬—Í
+		! ddk: ï¿½eï¿½ï¿½ï¿½aï¿½Tï¿½Cï¿½Yï¿½Atsci: ï¿½Õ•ï¿½ï¿½ï¿½ï¿½Ê‚ï¿½ï¿½lï¿½ï¿½ï¿½ï¿½ï¿½È‚ï¿½ï¿½Æ‚ï¿½ï¿½Ì–ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Eï¿½|ï¿½ï¿½ï¿½ï¿½
 	real(8),dimension(:),allocatable :: ddist_mm, rdsgi, uci, tsci0, ddk, sum_f, wfk
 	real(8),dimension(:,:),allocatable :: pdist_m_100, pmk0
 	real(8),dimension(:,:),allocatable :: pdist_d_100, pdk0
-		! e_t: ‘JˆÚ‘wŒúAdm_t: ‘JˆÚ‘w‚Ì’†‰›—±ŒaAdm_m: ŒğŠ·‘w‚Ì’†‰›—±ŒaAtscm: ’†‰›—±Œa‚É‘Î‚·‚éŒÀŠE–³ŸŒ³‘|—¬—Í
+		! e_t: ï¿½Jï¿½Ú‘wï¿½ï¿½ï¿½Adm_t: ï¿½Jï¿½Ú‘wï¿½Ì’ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½aï¿½Adm_m: ï¿½ï¿½ï¿½ï¿½ï¿½wï¿½Ì’ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½aï¿½Atscm: ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½aï¿½É‘Î‚ï¿½ï¿½ï¿½ï¿½ï¿½Eï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½|ï¿½ï¿½ï¿½ï¿½
 	real(8),dimension(:,:),allocatable :: eta_base, e_t, dm_t, dm_m, dmxx, tscm
-		! p_m, p_t, p_d: ŒğŠ·‘wA‘JˆÚ‘wA‘ÍÏ‘w‚ÌŠe—±Œa‚Ì‘¶İ—¦
+		! p_m, p_t, p_d: ï¿½ï¿½ï¿½ï¿½ï¿½wï¿½Aï¿½Jï¿½Ú‘wï¿½Aï¿½ÍÏ‘wï¿½ÌŠeï¿½ï¿½ï¿½aï¿½Ì‘ï¿½ï¿½İ—ï¿½
 	real(8),dimension(:,:,:),allocatable :: dex_mix, qb_xi_mix, qb_et_mix, p_m, p_t, dm_d
 	real(8),dimension(:,:,:),allocatable :: qbxkc, qbykc
-		! tsk: Še—±Œa‚Ì–³ŸŒ³‘|—¬—ÍAtsck: Še—±Œa‚Ì–³ŸŒ³ŒÀŠE‘|—¬—Í
+		! tsk: ï¿½eï¿½ï¿½ï¿½aï¿½Ì–ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½|ï¿½ï¿½ï¿½ÍAtsck: ï¿½eï¿½ï¿½ï¿½aï¿½Ì–ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Eï¿½|ï¿½ï¿½ï¿½ï¿½
 	real(8),dimension(:,:,:),allocatable :: tsk, tsck, usck
 	real(8),dimension(:,:,:,:),allocatable :: p_d
 
@@ -2178,7 +2178,7 @@ contains
        end do
     end if
     !
-    ! ------ áŠQ•¨ƒZƒ‹‚Ì•â³ ------
+    ! ------ ï¿½ï¿½Qï¿½ï¿½ï¿½Zï¿½ï¿½ï¿½Ì•â³ ------
     !  Main channel
     do i = 1, nx-1
        if(j_conf.eq.0) then		!h101104 conf
@@ -2314,17 +2314,17 @@ contains
     end do
     if(j_conf == 1) then		!h101104 conf
        do j = j_t1, j_t2
-          qu(  i_t1,j) = qu(  i_t1-1,j)		!h101104 conf1‰º—¬’[
+          qu(  i_t1,j) = qu(  i_t1-1,j)		!h101104 conf1ï¿½ï¿½ï¿½ï¿½ï¿½[
           q_xi(i_t1,j) = q_xi(i_t1-1,j)
           yu(  i_t1,j) = yu(  i_t1-1,j)
           uti( i_t1,j) = uti( i_t1-1,j)
        end do
     else if(j_conf >= 2) then
-       qu(  j_t1,j) = qu(  j_t1+jxd,j)		!h101104 conf23‰º—¬’[
+       qu(  j_t1,j) = qu(  j_t1+jxd,j)		!h101104 conf23ï¿½ï¿½ï¿½ï¿½ï¿½[
        q_xi(j_t1,j) = q_xi(j_t1+jxd,j)
        yu(  j_t1,j) = yu(  j_t1+jxd,j)
        uti( j_t1,j) = uti( j_t1+jxd,j)
-       qu(  j_t2,j) = qu(  j_t2-jxd,j)		!h101104 conf23ã—¬’[
+       qu(  j_t2,j) = qu(  j_t2-jxd,j)		!h101104 conf23ï¿½ã—¬ï¿½[
        q_xi(j_t2,j) = q_xi(j_t2-jxd,j)
        yu(  j_t2,j) = yu(  j_t2-jxd,j)
        uti( j_t2,j) = uti( j_t2-jxd,j)
@@ -2585,7 +2585,7 @@ contains
     real(8),dimension(0:im,0:jm),intent(in)    :: eta, hs
     real(8),dimension(0:im,0:jm),intent(inout) :: z  , hsxx
     !
-			!	—Ìˆæ‚ÌŠp‚Ìê‡
+			!	ï¿½Ìˆï¿½ÌŠpï¿½Ìê‡
 
 		hsxx( 0, 0) = hs( 1, 1)
 		hsxx(nx, 0) = hs(nx, 1)
@@ -2597,7 +2597,7 @@ contains
 		z( 0,ny) = eta( 1,ny)
 		z(nx,ny) = eta(nx,ny)
 
-			!	—Ìˆæ‚Ì•Ó‚Ìê‡
+			!	ï¿½Ìˆï¿½Ì•Ó‚Ìê‡
 
 !$omp do private(i)
 		do i=1,nx-1
@@ -2615,7 +2615,7 @@ contains
 			z(nx,j) = (eta(nx,j)+eta(nx,j+1))*0.5d0
 		end do
 
-			!	—Ìˆæ“à•”‚Ìê‡
+			!	ï¿½Ìˆï¿½ï¿½ï¿½ï¿½ï¿½Ìê‡
 
 !$omp do private(i,j)
 		do j=1,ny-1
@@ -3261,7 +3261,7 @@ contains
           yun(nx-1,j) = yun(   2,j)
        end do
 
-!!$omp do		! ‚¨‚©‚µ‚¢
+!!$omp do		! ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 !$omp single
        do j=1,ny-1
           yvn(   1,j) = yvn(nx-2,j)
@@ -6397,7 +6397,7 @@ contains
     !
     do n=0,nq
        !
-       ! ã—¬’[…ˆÊ‚ÌŒvZ
+       ! ï¿½ã—¬ï¿½[ï¿½ï¿½ï¿½Ê‚ÌŒvï¿½Z
        !
        if(q_ups(n) <= 1e-6) then
           !  h_ups(n) = h(1,j)
@@ -6435,7 +6435,7 @@ contains
 100    continue
        h_ups(n) = hh
        !				!h101019 conf
-       ! ã—¬’[…ˆÊ‚ÌŒvZixì‘¤j
+       ! ï¿½ã—¬ï¿½[ï¿½ï¿½ï¿½Ê‚ÌŒvï¿½Zï¿½iï¿½xï¿½ì‘¤ï¿½j
        !
        if(j_conf.eq.1) then
           if(q_ups_t(n).le.1e-6) then
@@ -6500,7 +6500,7 @@ contains
        end if
        !				!h101019 conf
        !
-       ! ‰º—¬’[…ˆÊ‚ÌŒvZ
+       ! ï¿½ï¿½ï¿½ï¿½ï¿½[ï¿½ï¿½ï¿½Ê‚ÌŒvï¿½Z
        !
        if( j_wl == 1 .or. j_wl == 3) then
           jss1=1				!h101019 conf
@@ -6602,7 +6602,7 @@ contains
 			hsmax2_t2 = (snmm(nnxm,j_t2+js2)*qmax_t/(chb_t2(j_t2)*dsqrt(slope_up_t)))**0.6d0*100.d0
 		end if
 !
-	! ã—¬’[…ˆÊ‚ÌŒvZ
+	! ï¿½ã—¬ï¿½[ï¿½ï¿½ï¿½Ê‚ÌŒvï¿½Z
 
 		if( j_conf==0 ) then
 			jss1 = 1
@@ -6652,7 +6652,7 @@ contains
 
 		end if
 !
-	! ã—¬’[…ˆÊ‚ÌŒvZixì‘¤j
+	! ï¿½ã—¬ï¿½[ï¿½ï¿½ï¿½Ê‚ÌŒvï¿½Zï¿½iï¿½xï¿½ì‘¤ï¿½j
 !
 		if( j_conf==1 ) then
 			
@@ -7800,14 +7800,14 @@ module cell2grid_m
     real(8),dimension(0:im,0:jm),intent(out)    :: f_g
     integer :: i,j
     !
-			!	—Ìˆæ‚ÌŠp‚Ìê‡
+			!	ï¿½Ìˆï¿½ÌŠpï¿½Ìê‡
 
 		f_g( 0, 0) = f_c( 1, 1)
 		f_g(nx, 0) = f_c(nx, 1)
 		f_g( 0,ny) = f_c( 1,ny)
 		f_g(nx,ny) = f_c(nx,ny)
 
-			!	—Ìˆæ‚Ì•Ó‚Ìê‡
+			!	ï¿½Ìˆï¿½Ì•Ó‚Ìê‡
 !$omp do private(i)
 		do i=1,nx-1
 			f_g(i, 0) = (f_c(i, 1)+f_c(i+1, 1))*0.5d0
@@ -7820,7 +7820,7 @@ module cell2grid_m
 			f_g(nx,j) = (f_c(nx,j)+f_c(nx,j+1))*0.5d0
 		end do
 
-			!	—Ìˆæ“à•”‚Ìê‡
+			!	ï¿½Ìˆï¿½ï¿½ï¿½ï¿½ï¿½Ìê‡
 !$omp do private(i,j)
 		do j=1,ny-1
 			do i=1,nx-1
@@ -8178,6 +8178,52 @@ contains
     !
   end subroutine dmcal
   ! --------------------------------------------------------------------
+  ! Helper function: Calculate bed slope derivative in xi-direction
+  ! Based on flow direction (ubxi) and boundary conditions
+  pure function calc_dzdxi_slope(ubxi_val, i, nx, eta_im1, eta_i, eta_ip1, r_dxi) result(dzdxi)
+    implicit none
+    real(8), intent(in) :: ubxi_val, eta_im1, eta_i, eta_ip1, r_dxi
+    integer, intent(in) :: i, nx
+    real(8) :: dzdxi
+
+    if( ubxi_val > 0.d0 ) then
+      if( i == nx ) then
+        dzdxi = (-eta_im1 + eta_i) * r_dxi
+      else
+        dzdxi = (-eta_i + eta_ip1) * r_dxi
+      end if
+    else
+      if( i == 1 ) then
+        dzdxi = (-eta_i + eta_ip1) * r_dxi
+      else
+        dzdxi = (-eta_im1 + eta_i) * r_dxi
+      end if
+    end if
+  end function calc_dzdxi_slope
+  ! --------------------------------------------------------------------
+  ! Helper function: Calculate bed slope derivative in eta-direction
+  ! Based on flow direction (ubet) and boundary conditions
+  pure function calc_dzdet_slope(ubet_val, j, ny, eta_jm1, eta_j, eta_jp1, r_det) result(dzdet)
+    implicit none
+    real(8), intent(in) :: ubet_val, eta_jm1, eta_j, eta_jp1, r_det
+    integer, intent(in) :: j, ny
+    real(8) :: dzdet
+
+    if( ubet_val < 0.d0 ) then
+      if( j == 1 ) then
+        dzdet = (-eta_j + eta_jp1) * r_det
+      else
+        dzdet = (-eta_jm1 + eta_j) * r_det
+      end if
+    else
+      if( j == ny ) then
+        dzdet = (-eta_jm1 + eta_j) * r_det
+      else
+        dzdet = (-eta_j + eta_jp1) * r_det
+      end if
+    end if
+  end function calc_dzdet_slope
+  ! --------------------------------------------------------------------
 	subroutine qbcal_w_mix(ux0,uy0,hs0,gamma_m,dsmt,pi_bed,tantc &
 			,j_bank,i_erosion_start,i_erosion_end,bheight)
 
@@ -8243,81 +8289,11 @@ contains
             uxbed = coss*us_bed(i,j)-sins*un_bed(i,j)
             uybed = sins*us_bed(i,j)+coss*un_bed(i,j)
 				vb = dsqrt( uxbed**2.d0+uybed**2.d0 ) 
-	            
-	!			if( ubxiti(i,j)>0.d0 ) then
-	!				if( i==nx ) then
-	!					dzdxi = (-eta(i-1,j)+eta(i,j))*r_dxi*xi_r_up(i-1,j)
-	!				else
-	!					dzdxi = (-eta(i,j)+eta(i+1,j))*r_dxi*xi_r_up(i,j)
-	!				end if
-	!			else
-	!				if( i==1 ) then
-	!					dzdxi = (-eta(i,j)+eta(i+1,j))*r_dxi*xi_r_up(i,j)
-	!				else
-	!					dzdxi = (-eta(i-1,j)+eta(i,j))*r_dxi*xi_r_up(i-1,j)
-	!				end if
-	!			end if
-				
-	!			if( ubetti(i,j)<0.d0 ) then
-	!				if( j==1 ) then
-	!					dzdet = (-eta(i,j)+eta(i,j+1))*r_det*et_r_vp(i,j)
-	!				else
-	!					dzdet = (-eta(i,j-1)+eta(i,j))*r_det*et_r_vp(i,j-1)
-	!				end if
-	!			else
-	!				if( j==ny ) then
-	!					dzdet = (-eta(i,j-1)+eta(i,j))*r_det*et_r_vp(i,j-1)
-	!				else
-	!					dzdet = (-eta(i,j)+eta(i,j+1))*r_det*et_r_vp(i,j)
-	!				end if			
-	!			end if
 
-	!			theta_x(i,j) = datan(dzdxi)
-	!			theta_y(i,j) = datan(dzdet)
+			! Calculate bed slope derivatives using helper functions
+			dzdxi = calc_dzdxi_slope(ubxi(i,j), i, nx, eta(i-1,j), eta(i,j), eta(i+1,j), r_dxi)
+			dzdet = calc_dzdet_slope(ubet(i,j), j, ny, eta(i,j-1), eta(i,j), eta(i,j+1), r_det)
 
-				if( ubxi(i,j)>0.d0 ) then
-					if( i==nx ) then
-						dzdxi = (-eta(i-1,j)+eta(i,j))*r_dxi
-					else
-						dzdxi = (-eta(i,j)+eta(i+1,j))*r_dxi
-					end if
-				else
-					if( i==1 ) then
-						dzdxi = (-eta(i,j)+eta(i+1,j))*r_dxi
-					else
-						dzdxi = (-eta(i-1,j)+eta(i,j))*r_dxi
-					end if
-				end if
-				
-				if( ubet(i,j)<0.d0 ) then
-					if( j==1 ) then
-						dzdet = (-eta(i,j)+eta(i,j+1))*r_det
-					else
-						dzdet = (-eta(i,j-1)+eta(i,j))*r_det
-					end if
-				else
-					if( j==ny ) then
-						dzdet = (-eta(i,j-1)+eta(i,j))*r_det
-					else
-						dzdet = (-eta(i,j)+eta(i,j+1))*r_det
-					end if
-				end if
-
-!				if( i==1 ) then
-!					dzdxi = (-eta(i,j)+eta(i+1,j))*r_dxi
-!				else if( i==nx ) then
-!					dzdxi = (-eta(i-1,j)+eta(i,j))*r_dxi
-!				else
-!					dzdxi = (-eta(i-1,j)+eta(i+1,j))*r_dxi*0.5d0
-!				end if
-				
-!				if( j==1 ) then
-!					dzdet = (-eta(i,j)+eta(i,j+1))*r_det
-!				else if( j==ny ) then
-!					dzdet = (-eta(i,j-1)+eta(i,j))*r_det
-!				else
-!					dzdet = (-eta(i,j-1)+eta(i,j+1))*r_det
-!				end if
 
 				theta_x(i,j) = datan(xi_x(i,j)*dzdxi+et_x(i,j)*dzdet)
 				theta_y(i,j) = datan(xi_y(i,j)*dzdxi+et_y(i,j)*dzdet)
@@ -8790,7 +8766,7 @@ contains
    ! -------------------------------------------------------------
    !
    ! ----- cal. of bed elevation changes -----
-   !       ‰Í°‚‚Ì•ÏX‚ÌŒvZ
+   !       ï¿½Íï¿½ï¿½ï¿½ï¿½Ì•ÏXï¿½ÌŒvï¿½Z
    !
    
 !!$omp single
@@ -8916,7 +8892,7 @@ contains
 		end do
    !
    ! ------ cal. of sediment fraction changes in exchange layer ------
-   !        ‰Í°‚‚Æ‰Í°Ş—¿—±“x•ª•z‚ÌŒvZ
+   !        ï¿½Íï¿½ï¿½ï¿½ï¿½Æ‰Íï¿½ï¿½Ş—ï¿½ï¿½ï¿½ï¿½xï¿½ï¿½ï¿½zï¿½ÌŒvï¿½Z
    !
 
 		nbmin =  9999
@@ -9046,7 +9022,7 @@ contains
    ! -------------------------------------------------------------
    !
    ! ----- cal. of bed elevation changes -----
-   !       ‰Í°‚‚Ì•ÏX‚ÌŒvZ
+   !       ï¿½Íï¿½ï¿½ï¿½ï¿½Ì•ÏXï¿½ÌŒvï¿½Z
    !
    
 !!$omp single
@@ -9179,7 +9155,7 @@ contains
 		end do
    !
    ! ------ cal. of sediment fraction changes in exchange layer ------
-   !        ‰Í°‚‚Æ‰Í°Ş—¿—±“x•ª•z‚ÌŒvZ
+   !        ï¿½Íï¿½ï¿½ï¿½ï¿½Æ‰Íï¿½ï¿½Ş—ï¿½ï¿½ï¿½ï¿½xï¿½ï¿½ï¿½zï¿½ÌŒvï¿½Z
    !
 
 		nbmin =  9999
@@ -9290,7 +9266,7 @@ contains
 		integer :: k
 !		double precision :: p_tot
 		
-		!‘ÍÏ
+		!ï¿½Íï¿½
 		if( dex(i,j)>0.d0 ) then
 			if( e_t(i,j)+dex(i,j)<e_d ) then
 				e_t_new = e_t(i,j)+dex(i,j)
@@ -9310,7 +9286,7 @@ contains
 				end do
 			end if
 			
-		!’á‰º
+		!ï¿½á‰º
 		else
 			if( e_t(i,j)+dex(i,j)>0.d0 ) then
 				e_t_new = e_t(i,j)+dex(i,j)
@@ -9326,8 +9302,8 @@ contains
 					nb_new = 0
 					do k=1,nk
 						p_m_new(k) = p_m(i,j,k)+e_t(i,j)/e_m*p_t(i,j,k)+dex_mix(i,j,k)/e_m
-						p_t_new(k) = p_d(i,j,nb(i,j),k)		! ƒ_ƒ~[
-						p_d_new(k) = p_t_new(k)					! ƒ_ƒ~[
+						p_t_new(k) = p_d(i,j,nb(i,j),k)		! ï¿½_ï¿½~ï¿½[
+						p_d_new(k) = p_t_new(k)					! ï¿½_ï¿½~ï¿½[
 					end do
 				else
 					e_t_new = e_t(i,j)+dex(i,j)+e_d
@@ -9344,7 +9320,7 @@ contains
 		end if
 		
 		if( nb_new<0 ) then
-			write(*,*) 'Error !'		!‚±‚ÌğŒ‚É‚Í“ü‚ç‚È‚¢‚Í‚¸
+			write(*,*) 'Error !'		!ï¿½ï¿½ï¿½Ìï¿½ï¿½ï¿½ï¿½É‚Í“ï¿½ï¿½ï¿½È‚ï¿½ï¿½Í‚ï¿½
 			write(*,*) 'The number of deposited layer is less than 0 at i=',i,'j=',j
 			write(*,*) 'Please change the thickness of deposited layer, &
           			thickness of movable bed layer or the maximum number of deposited layer.'
@@ -9416,23 +9392,23 @@ contains
 			do k=1,nk
 				p_m_new(k) = p_m(i,j,k)*(emb(i,j)-e_t_new)/emb_new+dex_mix(i,j,k)/emb_new
 				p_t_new(k) = p_m(i,j,k)
-				p_d_new(k) = p_t_new(k)		! ƒ_ƒ~[
+				p_d_new(k) = p_t_new(k)		! ï¿½_ï¿½~ï¿½[
 			end do
 		else if( emb_new<=0.d0 ) then
 			e_t_new = 0.d0
 			
 			do k=1,nk
 				p_m_new(k) = 0.d0
-				p_t_new(k) = p_m_new(k)		! ƒ_ƒ~[
-				p_d_new(k) = p_t_new(k)		! ƒ_ƒ~[
+				p_t_new(k) = p_m_new(k)		! ï¿½_ï¿½~ï¿½[
+				p_d_new(k) = p_t_new(k)		! ï¿½_ï¿½~ï¿½[
 			end do
 		else
 			e_t_new = 0.d0
 			
 			do k=1,nk
 				p_m_new(k) = (emb(i,j)*p_m(i,j,k)+dex_mix(i,j,k))/emb_new
-				p_t_new(k) = p_m_new(k)		! ƒ_ƒ~[
-				p_d_new(k) = p_t_new(k)		! ƒ_ƒ~[
+				p_t_new(k) = p_m_new(k)		! ï¿½_ï¿½~ï¿½[
+				p_d_new(k) = p_t_new(k)		! ï¿½_ï¿½~ï¿½[
 			end do
 		end if
 				
@@ -9689,16 +9665,16 @@ module ebank_m
 
 		dzx = 0.;
 !
-! --- ‰¡’f•ûŒü‚Ìƒ`ƒFƒbƒN ---
+! --- ï¿½ï¿½ï¿½fï¿½ï¿½ï¿½ï¿½ï¿½Ìƒ`ï¿½Fï¿½bï¿½N ---
 !
 		do i=1,nx
 			do j=1,ny-1
 				dedn(i,j) = (eta(i,j+1)-eta(i,j))/dnx(i,j)
 			end do
 			do j=ny-1,1,-1
-				if( ijo_in(i,j)==0 .and. ijo_in(i,j+1)==0 ) then		! ‚Ç‚¿‚ç‚Æ‚à\‘¢•¨‚Å‚Í‚È‚¢
-					if( hs(i,j)>hmin .or. hs(i,j+1)>hmin ) then			! …’†‚©…Û‚Ì
-						if( phi(i,j+1)==1.d0 ) then							! •ö‚ê‚é‚Ù‚¤‚ÉŒğŠ·‘wˆÈã‚Ì»‚ª‚ ‚é
+				if( ijo_in(i,j)==0 .and. ijo_in(i,j+1)==0 ) then		! ï¿½Ç‚ï¿½ï¿½ï¿½Æ‚ï¿½ï¿½\ï¿½ï¿½ï¿½ï¿½ï¿½Å‚Í‚È‚ï¿½
+					if( hs(i,j)>hmin .or. hs(i,j+1)>hmin ) then			! ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Û‚Ìï¿½
+						if( phi(i,j+1)==1.d0 ) then							! ï¿½ï¿½ï¿½ï¿½ï¿½Ù‚ï¿½ï¿½ÉŒï¿½ï¿½ï¿½ï¿½wï¿½Èï¿½Ìï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 							if( dedn(i,j)>tantc ) then
 								dz1 = (eta(i,j+1)-eta(i,j)-tantc*dnx(i,j))/(1.d0+sj(i,j+1)/sj(i,j))
 								dz2 = -sj(i,j+1)/sj(i,j)*dz1
@@ -9734,7 +9710,7 @@ module ebank_m
 			end do
 		end do
 !
-! --- c’f•ûŒü‚Ìƒ`ƒFƒbƒN ---
+! --- ï¿½cï¿½fï¿½ï¿½ï¿½ï¿½ï¿½Ìƒ`ï¿½Fï¿½bï¿½N ---
 !
 		do j=1,ny
 			do i=1,nx-1
@@ -9847,16 +9823,16 @@ module ebank_m
 			end do
 		end do
 !
-! --- ‰¡’f•ûŒü‚Ìƒ`ƒFƒbƒN ---
+! --- ï¿½ï¿½ï¿½fï¿½ï¿½ï¿½ï¿½ï¿½Ìƒ`ï¿½Fï¿½bï¿½N ---
 !
 		do i=1,nx
 			do j=1,ny-1
 				dedn(i,j) = (eta(i,j+1)-eta(i,j))/dnx(i,j)
 			end do
 			do j=ny-1,1,-1
-				if( ijo_in(i,j)==0 .and. ijo_in(i,j+1)==0 ) then		! ‚Ç‚¿‚ç‚Æ‚à\‘¢•¨‚Å‚Í‚È‚¢
-					if( hs(i,j)>hmin .or. hs(i,j+1)>hmin ) then			! …’†‚©…Û‚Ì
-						if( phi(i,j+1)==1.d0 ) then							! •ö‚ê‚é‚Ù‚¤‚ÉŒğŠ·‘wˆÈã‚Ì»‚ª‚ ‚é
+				if( ijo_in(i,j)==0 .and. ijo_in(i,j+1)==0 ) then		! ï¿½Ç‚ï¿½ï¿½ï¿½Æ‚ï¿½ï¿½\ï¿½ï¿½ï¿½ï¿½ï¿½Å‚Í‚È‚ï¿½
+					if( hs(i,j)>hmin .or. hs(i,j+1)>hmin ) then			! ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Û‚Ìï¿½
+						if( phi(i,j+1)==1.d0 ) then							! ï¿½ï¿½ï¿½ï¿½ï¿½Ù‚ï¿½ï¿½ÉŒï¿½ï¿½ï¿½ï¿½wï¿½Èï¿½Ìï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 							if( dedn(i,j)>tantc ) then
 								dz1 = (eta(i,j+1)-eta(i,j)-tantc*dnx(i,j))/(1.d0+sj(i,j+1)/sj(i,j))
 								dz2 = -sj(i,j+1)/sj(i,j)*dz1
@@ -9900,7 +9876,7 @@ module ebank_m
 			end do
 		end do
 !
-! --- c’f•ûŒü‚Ìƒ`ƒFƒbƒN ---
+! --- ï¿½cï¿½fï¿½ï¿½ï¿½ï¿½ï¿½Ìƒ`ï¿½Fï¿½bï¿½N ---
 !
 		do j=1,ny
 			do i=1,nx-1
@@ -10192,7 +10168,7 @@ end module cross_sectional_output
 		end do
 !$omp end single
 
-					!	—Ìˆæ‚Ì•Ó‚Ìê‡
+					!	ï¿½Ìˆï¿½Ì•Ó‚Ìê‡
 
 !$omp do private(i,k)
 		do i=1,nx-1
@@ -10210,7 +10186,7 @@ end module cross_sectional_output
 			end do
 		end do
 
-					!	—Ìˆæ“à•”‚Ìê‡
+					!	ï¿½Ìˆï¿½ï¿½ï¿½ï¿½ï¿½Ìê‡
 
 !$omp do private(i,j,k)
 		do j=1,ny-1
@@ -10417,7 +10393,7 @@ Program Shimizu
 
      CALL cg_iric_open(condFile, IRIC_MODE_MODIFY, FID, IER)
 
-!     ! gui‚Écgnsƒtƒ@ƒCƒ‹‚ğ“Ç‚İ‚Å‚ ‚é‚±‚Æ‚ğ’m‚ç‚¹‚éƒtƒ@ƒCƒ‹‚ğ¶¬
+!     ! guiï¿½ï¿½cgnsï¿½tï¿½@ï¿½Cï¿½ï¿½ï¿½ï¿½Çï¿½ï¿½İ‚Å‚ï¿½ï¿½é‚±ï¿½Æ‚ï¿½mï¿½ç‚¹ï¿½ï¿½tï¿½@ï¿½Cï¿½ï¿½ï¿½ğ¶ï¿½
 !     call iric_initoption(IRIC_OPTION_CANCEL, ier)
 
      call cg_iRIC_Read_Grid2d_Str_Size(fid,ni4, nj4, ier)
@@ -10453,12 +10429,12 @@ Program Shimizu
      
      CALL CG_IRIC_READ_INTEGER(fid,'j_conf', j_conf, ier)
    !
-   !  j_conf = 0 ‡—¬“_–³‚µ
-   !  j_conf = 1 ‡—¬“_‚ ‚è(ƒ^ƒCƒvA•ªŠò‡—¬)
-   !  j_conf = 2 ‡—¬“_‚ ‚è(ƒ^ƒCƒvB‰¡—¬“ü‡—¬A¶Šİ‚©‚ç)
-   !  j_conf = 3 ‡—¬“_‚ ‚è(ƒ^ƒCƒvB‰¡—¬“ü‡—¬A‰EŠİ‚©‚ç)
-   !  –{ì j_m1--j_m2
-   !  xì j_t1--j_t2
+   !  j_conf = 0 ï¿½ï¿½ï¿½ï¿½ï¿½_ï¿½ï¿½ï¿½ï¿½
+   !  j_conf = 1 ï¿½ï¿½ï¿½ï¿½ï¿½_ï¿½ï¿½ï¿½ï¿½(ï¿½^ï¿½Cï¿½vAï¿½ï¿½ï¿½ò‡—ï¿½)
+   !  j_conf = 2 ï¿½ï¿½ï¿½ï¿½ï¿½_ï¿½ï¿½ï¿½ï¿½(ï¿½^ï¿½Cï¿½vBï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Aï¿½ï¿½ï¿½İ‚ï¿½ï¿½ï¿½)
+   !  j_conf = 3 ï¿½ï¿½ï¿½ï¿½ï¿½_ï¿½ï¿½ï¿½ï¿½(ï¿½^ï¿½Cï¿½vBï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Aï¿½Eï¿½İ‚ï¿½ï¿½ï¿½)
+   !  ï¿½{ï¿½ï¿½ j_m1--j_m2
+   !  ï¿½xï¿½ï¿½ j_t1--j_t2
      !
      if(j_conf.eq.1) then
         write(*,*) 'Confluence TYPE-A'
@@ -10499,71 +10475,71 @@ Program Shimizu
    !
      CALL CG_IRIC_READ_INTEGER(fid,'j_wl', j_wl, ier)
    !
-   !   j_wl = 0 ...‰º—¬’[…ˆÊˆê’è’l‚ğ—^‚¦‚é(h_down)
-   !   j_wl = 1 ...‰º—¬’[…ˆÊ‚Í“™—¬ŒvZ‚Å‹‚ß‚é
-   !   j_wl = 2 ...‰º—¬’[…ˆÊ‚Íƒtƒ@ƒCƒ‹‚©‚ç“Ç‚İ‚Ş
-	!   j_wl = 3 ...‰º—¬’[…ˆÊ‚Í©—R—¬o
+   !   j_wl = 0 ...ï¿½ï¿½ï¿½ï¿½ï¿½[ï¿½ï¿½ï¿½Êˆï¿½ï¿½lï¿½ï¿½^ï¿½ï¿½ï¿½ï¿½(h_down)
+   !   j_wl = 1 ...ï¿½ï¿½ï¿½ï¿½ï¿½[ï¿½ï¿½ï¿½Ê‚Í“ï¿½ï¿½ï¿½ï¿½vï¿½Zï¿½Å‹ï¿½ï¿½ß‚ï¿½
+   !   j_wl = 2 ...ï¿½ï¿½ï¿½ï¿½ï¿½[ï¿½ï¿½ï¿½Ê‚Íƒtï¿½@ï¿½Cï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ç‚İï¿½ï¿½ï¿½
+	!   j_wl = 3 ...ï¿½ï¿½ï¿½ï¿½ï¿½[ï¿½ï¿½ï¿½Ê‚Íï¿½ï¿½Rï¿½ï¿½ï¿½o
 
      CALL cg_iric_read_real(fid,'h_down', h_down, ier)
    !
-   !   h_dwown = ‰º—¬’[…ˆÊ‚Ì’l(ã‹Lj_wl=0‚Ì‚Ì‚İ—LŒø)
+   !   h_dwown = ï¿½ï¿½ï¿½ï¿½ï¿½[ï¿½ï¿½ï¿½Ê‚Ì’l(ï¿½ï¿½Lj_wl=0ï¿½Ìï¿½ï¿½Ì‚İ—Lï¿½ï¿½)
    
      CALL CG_IRIC_READ_INTEGER(fid,'j_slope', j_slope, ier)
    !
-   !   ã‹Lj_wl=1‚Ì“™—¬ŒvZ‚É—p‚¢‚éŒù”z‚ğ
-   !   j_slope=0.... ‰Í°ƒf[ƒ^‚©‚ç©“®“I‚ÉŒvZ‚·‚é
-   !   j_slope=1.... —^‚¦‚é¨‚±‚Ì‚Í—^‚¦‚é’l‚ÍŸ‚Ìbh_slope‚Ì’l
+   !   ï¿½ï¿½Lj_wl=1ï¿½Ìï¿½ï¿½ï¿½ï¿½ï¿½ï¿½vï¿½Zï¿½É—pï¿½ï¿½ï¿½ï¿½ï¿½ï¿½zï¿½ï¿½
+   !   j_slope=0.... ï¿½Íï¿½ï¿½fï¿½[ï¿½^ï¿½ï¿½ï¿½ç©ï¿½ï¿½ï¿½Iï¿½ÉŒvï¿½Zï¿½ï¿½ï¿½ï¿½
+   !   j_slope=1.... ï¿½^ï¿½ï¿½ï¿½é¨ï¿½ï¿½ï¿½Ìï¿½ï¿½Í—^ï¿½ï¿½ï¿½ï¿½lï¿½Íï¿½ï¿½ï¿½bh_slopeï¿½Ì’l
 
      CALL cg_iric_read_real(fid,'bh_slope', bh_slope, ier)
    !
-   !   ã‹Lj_wl=1‚Åj_slope=1‚Ìê‡‚É—^‚¦‚éŒù”z = bh_slope
+   !   ï¿½ï¿½Lj_wl=1ï¿½ï¿½j_slope=1ï¿½Ìê‡ï¿½É—^ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½z = bh_slope
    !
    ! ------ Parameters for Upstream Boundary ------
    !
      CALL CG_IRIC_READ_INTEGER(fid,'j_upv', j_upv, ier)
    !
-   !  j_upv =1 ã—¬’[‚Ì—¬‘¬‚ğ“™—¬ŒvZ‚Å—^‚¦‚é
-   !  j_upv =2 ã—¬’[‚Ì—¬‘¬‚ğAã—¬’[‚Ì…[‚ğg‚Á‚Ä—¬—Ê‚©‚ç‹tZ‚·‚é
+   !  j_upv =1 ï¿½ã—¬ï¿½[ï¿½Ì—ï¿½ï¿½ï¿½ï¿½ğ“™—ï¿½ï¿½vï¿½Zï¿½Å—^ï¿½ï¿½ï¿½ï¿½
+   !  j_upv =2 ï¿½ã—¬ï¿½[ï¿½Ì—ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Aï¿½ã—¬ï¿½[ï¿½Ìï¿½ï¿½[ï¿½ï¿½ï¿½gï¿½ï¿½ï¿½Ä—ï¿½ï¿½Ê‚ï¿½ï¿½ï¿½tï¿½Zï¿½ï¿½ï¿½ï¿½
    !
      CALL CG_IRIC_READ_INTEGER(fid,'j_upv_slope', j_upv_slope, ier)
    !
-   !  ã‹Lj_upv=1‚Ì‚Æ‚«‚Ì“™—¬ŒvZ‚Ég—p‚·‚éŒù”z‚Ì—^‚¦•û
+   !  ï¿½ï¿½Lj_upv=1ï¿½Ì‚Æ‚ï¿½ï¿½Ì“ï¿½ï¿½ï¿½ï¿½vï¿½Zï¿½Égï¿½pï¿½ï¿½ï¿½ï¿½ï¿½ï¿½zï¿½Ì—^ï¿½ï¿½ï¿½ï¿½
    !
-   !    j_upv_slope=0 .... ‰Í°ƒf[ƒ^‚©‚ç©“®“I‚ÉŒvZ
-   !    j_upv_slope=1 .... ’l‚ğ—^‚¦‚é¨‚±‚Ìê‡‚ÍŸ‚Ì€–Ú‚Ìuvp_slope
+   !    j_upv_slope=0 .... ï¿½Íï¿½ï¿½fï¿½[ï¿½^ï¿½ï¿½ï¿½ç©ï¿½ï¿½ï¿½Iï¿½ÉŒvï¿½Z
+   !    j_upv_slope=1 .... ï¿½lï¿½ï¿½^ï¿½ï¿½ï¿½é¨ï¿½ï¿½ï¿½Ìê‡ï¿½Íï¿½ï¿½Ìï¿½ï¿½Ú‚ï¿½uvp_slope
    !
      CALL cg_iric_read_real(fid,'upv_slope', upv_slope, ier)
      CALL cg_iric_read_real(fid,'upv_slope_t', upv_slope_t, ier)
    !                       
-   !   ã‹Lj_upv=1‚Åj_upv_slope=1‚Ìê‡‚É—^‚¦‚éŒù”z = upv_slope
-   !   xì‘¤‚ÌŒù”z = upv_slope_t
+   !   ï¿½ï¿½Lj_upv=1ï¿½ï¿½j_upv_slope=1ï¿½Ìê‡ï¿½É—^ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½z = upv_slope
+   !   ï¿½xï¿½ì‘¤ï¿½ÌŒï¿½ï¿½z = upv_slope_t
    !
    ! ---- Parameters for Initial Water Surface Profile-----
    !
      CALL CG_IRIC_READ_INTEGER(fid,'i_flow', i_flow, ier)
    !
-   !   i_flow=0 ‰Šú…–ÊŒ`‚Í’¼ü(ˆê’èŒù”z)
-   !   i_flow=1 ‰Šú…–ÊŒ`‚ÍÜü(‚PÜ“_‚Æ‚Q’¼ü)
-   !   i_flow=2 ‰Šú…–ÊŒ`‚Í“™—¬ŒvZ
-   !   i_flow=3 ‰Šú…–ÊŒ`‚Í•s“™—¬ŒvZ
+   !   i_flow=0 ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ÊŒ`ï¿½Í’ï¿½ï¿½ï¿½(ï¿½ï¿½ï¿½ï¿½ï¿½z)
+   !   i_flow=1 ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ÊŒ`ï¿½ÍÜï¿½(ï¿½Pï¿½Ü“_ï¿½Æ‚Qï¿½ï¿½ï¿½ï¿½)
+   !   i_flow=2 ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ÊŒ`ï¿½Í“ï¿½ï¿½ï¿½ï¿½vï¿½Z
+   !   i_flow=3 ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ÊŒ`ï¿½Í•sï¿½ï¿½ï¿½ï¿½ï¿½vï¿½Z
 
      CALL cg_iric_read_real(fid,'h_slope', h_slope, ier)
      CALL cg_iric_read_real(fid,'h_slope_t', h_slope_t, ier)
    !
-   !  ã‹Li_flow=0‚Ì‚Æ‚«‚Ì‰Šú…–ÊŒù”z  
-   !  ã‹Li_flow=0‚Ì‚Æ‚«‚Ìxì‚Ì‰Šú…–ÊŒù”z  
+   !  ï¿½ï¿½Li_flow=0ï¿½Ì‚Æ‚ï¿½ï¿½Ìï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ÊŒï¿½ï¿½z  
+   !  ï¿½ï¿½Li_flow=0ï¿½Ì‚Æ‚ï¿½ï¿½Ìxï¿½ï¿½Ìï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ÊŒï¿½ï¿½z  
 
      CALL cg_iric_read_real(fid,'x_bk', x_bk, ier)
    !
-   !  ã‹Li_flow=1‚Ì‚Æ‚«‚ÌŒù”z•Ï‰»“_‚Ì‰º—¬‚©‚ç‚Ì‹——£ x_bk
+   !  ï¿½ï¿½Li_flow=1ï¿½Ì‚Æ‚ï¿½ï¿½ÌŒï¿½ï¿½zï¿½Ï‰ï¿½ï¿½_ï¿½Ì‰ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ì‹ï¿½ï¿½ï¿½ x_bk
    !   
      CALL cg_iric_read_real(fid,'h_slope_1', h_slope_1, ier)
      CALL cg_iric_read_real(fid,'h_slope_2', h_slope_2, ier)
      CALL cg_iric_read_real(fid,'h_slope_12t', h_slope_12t, ier)
    !
-   !  ã‹Li_flow=1‚Ì‚Æ‚«‚Ì‰Šú…–ÊŒù”z(‰º—¬‘¤)h_slope_1
-   !  ã‹Li_flow=1‚Ì‚Æ‚«‚Ì‰Šú…–ÊŒù”z(ã—¬‘¤)h_slope_2
-   !  ã‹Li_flow=1‚Ì‚Æ‚«‚Ì‰Šú…–ÊŒù”z(ã—¬‘¤xì)h_slope_12t
+   !  ï¿½ï¿½Li_flow=1ï¿½Ì‚Æ‚ï¿½ï¿½Ìï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ÊŒï¿½ï¿½z(ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½)h_slope_1
+   !  ï¿½ï¿½Li_flow=1ï¿½Ì‚Æ‚ï¿½ï¿½Ìï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ÊŒï¿½ï¿½z(ï¿½ã—¬ï¿½ï¿½)h_slope_2
+   !  ï¿½ï¿½Li_flow=1ï¿½Ì‚Æ‚ï¿½ï¿½Ìï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ÊŒï¿½ï¿½z(ï¿½ã—¬ï¿½ï¿½ï¿½xï¿½ï¿½)h_slope_12t
    !
    ! ---- Parameters for Bed Material  -----
    !
@@ -10747,7 +10723,7 @@ Program Shimizu
      end if
      
      if( j_mix==0 ) then
-     	e_m = diam			! ‚Æ‚è‚ ‚¦‚¸
+     	e_m = diam			! ï¿½Æ‚è‚ ï¿½ï¿½ï¿½ï¿½
      end if
      
      if( j_mix==1 ) then
@@ -11223,7 +11199,7 @@ Program Shimizu
     !
     ! ----- set bed friction parameter -----
     !
-    do j = 0, ny              !•s—v‚¾‚ª”O‚Ì‚½‚ß
+    do j = 0, ny              !ï¿½sï¿½vï¿½ï¿½ï¿½ï¿½ï¿½Oï¿½Ì‚ï¿½ï¿½ï¿½
        do i = 0, nx
           snmm( i,j) = sn_g
        end do
@@ -11360,7 +11336,7 @@ Program Shimizu
 
     if( j_wl /= 0 ) h_down = - 999.
   !
-  !    slope “™—¬ŒvZ‚ğ‚·‚é‚½‚ß‚ÌŒù”z
+  !    slope ï¿½ï¿½ï¿½ï¿½ï¿½vï¿½Zï¿½ï¿½ï¿½ï¿½ï¿½é‚½ï¿½ß‚ÌŒï¿½ï¿½z
   !
     if(j_slope == 1.or.calculated_slope <= 0.) then
        slope = bh_slope
@@ -11632,8 +11608,8 @@ Program Shimizu
 
 !$omp end single
 
-!      if ( icount == 1.or.mod(icount-1,kmod) == 0 ) then		!h time=0‚ào—Í
-      if ( icount == 0.or.mod(icount,kmod) == 0 ) then		!h time=0‚ào—Í
+!      if ( icount == 1.or.mod(icount-1,kmod) == 0 ) then		!h time=0ï¿½ï¿½ï¿½oï¿½ï¿½
+      if ( icount == 0.or.mod(icount,kmod) == 0 ) then		!h time=0ï¿½ï¿½ï¿½oï¿½ï¿½
          if( iofrg == 0 ) then
             iofrg = 1
             if( i_re_flag_i == 0 ) then
@@ -11775,14 +11751,14 @@ Program Shimizu
      !
 !$omp single
 
-        ! ƒ†[ƒU‚ªGUIã‚Å "STOP" ƒ{ƒ^ƒ“‚ğ‰Ÿ‚µ‚ÄÀs‚ğƒLƒƒƒ“ƒZƒ‹‚µ‚½‚©Šm”F
+        ! ï¿½ï¿½ï¿½[ï¿½Uï¿½ï¿½GUIï¿½ï¿½ï¿½ "STOP" ï¿½{ï¿½^ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Äï¿½ï¿½sï¿½ï¿½ï¿½Lï¿½ï¿½ï¿½ï¿½ï¿½Zï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½mï¿½F
      call iric_check_cancel(ier)
      if(ier == 1) then
         write(*,*) "Solver is stopped because the STOP button was clicked."
         stop
      end if
 
-! iRIC GUI‚ÅÄ“Ç‚İ‚İƒ{ƒ^ƒ“‚ª‰Ÿ‚³‚ê‚½‚©ƒ`ƒFƒbƒN
+! iRIC GUIï¿½ÅÄ“Ç‚İï¿½ï¿½İƒ{ï¿½^ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ê‚½ï¿½ï¿½ï¿½`ï¿½Fï¿½bï¿½N
      call cg_iric_check_update(fid, ier)
 
      if(i_re_flag_o == 1 .and. time > opt_tmp(i_tmp_count)) then
